@@ -26,7 +26,7 @@ Tree-Graph Guided Multi-Agent Text-to-SVG Generation<br>
 <td><strong>Preprint 2026</strong> &nbsp; <strong><a href="https://cnsdqd-dyb.github.io/workshare/dica/">DiCa</a></strong><br>
 Displacement-Guided Caching for Multimodal Flow Editing<br>
 <sub><strong>Yubo Dong</strong>, Xu Jingran, Liang Zhang, Linjian Mo, Hehe Fan</sub><br>
-<a href="https://cnsdqd-dyb.github.io/workshare/dica/">Project</a> &middot; <a href="https://cnsdqd-dyb.github.io/workshare/dica/DiCa.pdf">PDF</a> &middot; <a href="https://cnsdqd-dyb.github.io/workshare/dica/#video">Video</a></td>
+<a href="https://cnsdqd-dyb.github.io/workshare/dica/">Project</a> &middot; <a href="https://cnsdqd-dyb.github.io/workshare/dica/DiCa.pdf">PDF</a> &middot; <a href="https://github.com/cnsdqd-dyb/DiCa-Flow">Repository</a> &middot; <a href="https://cnsdqd-dyb.github.io/workshare/dica/#video">Video</a></td>
 </tr>
 <tr>
 <td width="198"><a href="https://cnsdqd-dyb.github.io/workshare/2026/02/24/SuperResearch.html"><img width="190" src="assets/superresearch.png" alt="Super Research"></a></td>
