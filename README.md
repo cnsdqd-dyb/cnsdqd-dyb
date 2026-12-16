@@ -8,6 +8,12 @@ I’m **Yubo Dong (董玉博)**, a PhD student at **Zhejiang University** since 
 
 <table>
 <tr>
+<td width="198"><a href="https://cnsdqd-dyb.github.io/MG4D/"><img width="190" src="assets/mg4d.jpg" alt="MG4D tracks 3D motion in juggling, basketball and softball."></a></td>
+<td><strong>Project 2026</strong> &nbsp; <strong><a href="https://cnsdqd-dyb.github.io/MG4D/">MG4D</a></strong><br>
+Training-Free Spatiotemporal Multigrid Optimization for Online 4D Gaussian Splatting<br>
+<a href="https://cnsdqd-dyb.github.io/MG4D/">Project</a> &middot; <a href="https://cnsdqd-dyb.github.io/MG4D/#lab">Interactive demo</a> &middot; <a href="https://cnsdqd-dyb.github.io/MG4D/#results">Results</a></td>
+</tr>
+<tr>
 <td width="198"><a href="https://cnsdqd-dyb.github.io/workshare/messagesieve/"><img width="190" src="assets/messagesieve.png" alt="MessageSieve"></a></td>
 <td><strong>EMNLP 2026</strong> &nbsp; <strong><a href="https://cnsdqd-dyb.github.io/workshare/messagesieve/">MessageSieve</a></strong><br>
 Runtime Message Pruning for Accurate and Efficient LLM-Based Multi-Agent Communication<br>
